@@ -42,10 +42,16 @@ features:
       simulated model curve is automatically recalculated in real time.
 
 documentation:
+  - icon: fas fa-desktop
+    title: Application
+    description: >-
+      The [EasyReflectometry application documentation](https://docs.easyreflectometry.org)
+      covers installing and using the graphical application, with step-by-step
+      tutorials from loading data and building a model to fitting and reporting.
   - icon: fas fa-book
     title: Library
     description: >-
-      The [EasyReflectometry library documentation](https://docs.easyreflectometry.org)
+      The [EasyReflectometry library documentation](https://easyscience.github.io/reflectometry-lib)
       covers everything related to using EasyReflectometry as a python library.
 
 download:
