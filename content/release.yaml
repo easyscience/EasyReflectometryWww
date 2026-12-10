@@ -1,7 +1,7 @@
   release:
     app:
-      version: 1.7.0
-      date: 2026-12-02
+      version: 1.8.0
+      date: 2026-12-10
     lib:
-      version: 2.1.0
-      date: 2026-12-01
+      version: 2.2.0
+      date: 2026-12-10
